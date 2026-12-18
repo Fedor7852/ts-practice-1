@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "esnext",              // версия JavaScript, в которую компилируется код
+    "module": "nodenext",            // модульная система (для Node.js)
+    "strict": true,                  // включает все строгие проверки типов (включая strictNullChecks)
+    "rootDir": "./src",              // корневая папка исходников
+    "outDir": "./dist",              // папка для скомпилированных файлов
+    "esModuleInterop": true,         // совместимость с CommonJS-модулями
+    "forceConsistentCasingInFileNames": true, // строгий регистр в путях
+    "skipLibCheck": true,            // не проверять типы библиотек из node_modules
+    "verbatimModuleSyntax": false    // разрешить обычные import/export без import type
+  },
+  "include": ["src/**/*"],           // какие файлы компилировать
+  "exclude": ["node_modules", "dist"] // что игнорировать
+}

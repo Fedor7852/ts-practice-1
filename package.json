@@ -1,0 +1,16 @@
+﻿{
+    "version":  "1.0.0",
+    "name":  "ts-practice-1",
+    "description":  "Практическая работа: введение в TypeScript — типы, функции, мини-проект «Библиотека»",
+    "scripts":  {
+                    "functions":  "node dist/functions.js",
+                    "watch":  "tsc --watch",
+                    "build":  "tsc",
+                    "check-errors":  "tsc -p tsconfig.examples.json",
+                    "start":  "node dist/index.js"
+                },
+    "devDependencies":  {
+                            "typescript":  "^5.9.3"
+                        },
+    "private":  true
+}
